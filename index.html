@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>IronGo Региональное Такси</title>
+  <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sansation:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined" rel="stylesheet">
+</head>
+<body>
+  
+<header id="top" class="header">
+  <div class="container header-inner">
+    <button class="burger" aria-label="Меню">&#9776;</button>
+    <nav class="nav">
+      <button class="nav-btn active" data-target="main">Главная</button>
+      <button class="nav-btn" data-target="features">Функции</button>
+      <button class="nav-btn" data-target="how-works">Как это работает</button>
+      <button class="nav-btn" data-target="demo-slider">Демо</button>
+      <button class="nav-btn" data-target="contacts">Контакты</button>
+    </nav>
+  </div>
+</header>
+
+<section id="main" class="main-block">
+
+ <div class="map-scan"></div>
+  <div class="scan-circle"></div>
+
+  <!-- Красные маркеры -->
+  <div class="marker"></div>
+  <div class="marker"></div>
+  <div class="marker"></div>
+  <div class="marker"></div>
+  <div class="marker"></div>
+  <div class="marker"></div>
+
+  <!-- Белые движущиеся точки -->
+  <div class="white-dot"></div>
+  <div class="white-dot"></div>
+  <div class="white-dot"></div>
+  <div class="white-dot"></div>
+  <div class="white-dot"></div>
+  <div class="white-dot"></div>
+  <div class="white-dot"></div>
+  <div class="white-dot"></div>
+
+  <div class="pulse-circle"></div>
+  <div class="container flex center">
+    <div class="main-content">
+      <h1 class="title-with-logo">
+        IronGo
+        <img src="assets/irongo_logo.png" alt="Logo" class="logo-inline" />
+      </h1>
+      <p>Поездка по тарифу, который выбираешь ты!</p>
+      <div class="store-links">
+        <a href="https://apps.apple.com/ru/app/irongo/id1667755740?l=en-GB"><img src="assets/stores/appstore.png" alt="App Store"/></a>
+        <a href="https://play.google.com/store/apps/details?id=ru.irongodevs.iron_go&pcampaignid=web_share"><img src="assets/stores/googleplay.png" alt="Google Play"/></a>
+      </div>
+    </div>
+
+    <div class="mockup-gallery">
+      <div class="mockup-single">
+        <img src="assets/mockups/mockup.png" alt="Демонстрация приложения">
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="features" class="features-block">
+  <div class="container">
+    <h2>Возможности</h2>
+    <div class="features-list">
+      <div class="feature-card">
+        <img src="assets/icons/local_taxi.svg" alt="Оплата на месте" class="feature-icon" />
+        <h3>Предсказуемый доход</h3>
+        <p>Никаких скрытых вычетов, только понятные тарифы.</p>
+      </div>
+      <div class="feature-card">
+        <img src="assets/icons/partner_exchange.svg" alt="История парковок" class="feature-icon" />
+        <h3>Свободные тарифы</h3>
+        <p>Никаких фиксированных расценок — договаривайтесь о стоимости, которая справедлива для вас обоих</p>
+      </div>
+      <div class="feature-card">
+        <img src="assets/icons/map_search.svg" alt="Коды QR" class="feature-icon" />
+        <h3>Избранные маршруты</h3>
+        <p>Сохраняйте часто используемые пути для быстрого доступа.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="full-screen-hero scroll-reactive" id="hero">
+  <div class="svg-container">
+    <object 
+        type="image/svg+xml" 
+        data="assets/animations/search_driver_process.svg"
+        width="200%" 
+        height="200%">
+    </object>
+  </div>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <div class="hero-titles">
+      <h2 class="hero-title left-title">Как заказать такси?</h2>
+      <h2 class="hero-title right-title">Как начать принимать заказы?</h2>
+    </div>
+    <div class="lists-wrapper">
+      <ol class="hero-list left-list" start="1">
+        <li>Зарегистрируйтесь в приложении</li>
+        <li>Выберите адрес назначения</li>
+        <li>Найдите водителя поблизости</li>
+        <li>Согласуйте выгодную для вас стоимость</li>
+        <li>Начните поездку!</li>
+      </ol>
+      <ol class="hero-list right-list">
+        <li>Зарегистрируйтесь в приложении</li>
+        <li>Заполните анкету</li>
+        <li>Подготовьте документы (права, документы на авто)</li>
+        <li>Ознакомьтесь с договором оферты</li>
+        <li>Пройдите модерацию</li>
+        <li>Выезжайте на линию</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section id="how-works" class="works-block">
+  <h2 class="caption">Как это работает?</h2>
+  
+  <div class="svg-container">
+    <object 
+        type="image/svg+xml" 
+        data="assets/animations/search_driver_process.svg"
+        width="100%" 
+        height="100%">
+    </object>
+  </div>
+
+  <div class="container steps">
+    <div class="step step-odd">
+      <img src="assets/screenshot11.png" alt="Шаг 1" />
+      <div class="step-text">
+        <div class="step-number">1</div>
+        <h3>Присоединяйтесь!</h3>
+        <p>Зарегистрируйтесь по номеру телефона и откройте все преимущества нашего сервиса — это займет меньше минуты.</p>
+        <p>Для пассажиров — мгновенный поиск машин и прозрачное ценообразование🧍‍♂️</p>
+        <p>Водителям — гибкий график и стабильный доход. 🚗 </p>
+      </div>
+    </div>
+
+    <div class="step step-even">
+      <img src="assets/screenshot2.png" alt="Шаг 2" />
+      <div class="step-text">
+        <div class="step-number">2</div>
+        <h3>Выберите адрес подачи📍</h3>
+        <p>Введите адрес вручную, либо выберите на карте. Это позволит нам быстро найти автомобиль рядом с вами и обеспечить комфортную поездку.</p>
+      </div>
+    </div>
+
+    <div class="step step-odd">
+      <img src="assets/screenshot7.png" alt="Шаг 3" />
+      <div class="step-text">
+        <div class="step-number">3</div>
+        <h3>Цена по договорённости 💎</h3>
+        <p>Согласуйте комфортную стоимость поездки напрямую — вы сами контролируете бюджет и заработок.</p>
+      </div>
+    </div>
+
+    <div class="step step-even">
+      <img src="assets/screenshot5.png" alt="Шаг 4" />
+      <div class="step-text">
+        <div class="step-number">4</div>
+        <h3>Есть вопросы? 🆘</h3>
+        <p>Наши операторы сориентируют и помогут в любой ситуации — как водителям, так и пассажирам.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="demo-slider" class="slider-block">
+  <div class="container">
+    <h2 class="swiper-header">Демонстрация</h2>
+    <div class="swiper mySwiper">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide"><img src="assets/screenshot1.png" alt="Скриншот 1"/></div>
+        <div class="swiper-slide"><img src="assets/screenshot2.png" alt="Скриншот 2"/></div>
+        <div class="swiper-slide"><img src="assets/screenshot3.png" alt="Скриншот 3"/></div>
+        <div class="swiper-slide"><img src="assets/screenshot4.png" alt="Скриншот 4"/></div>
+        <div class="swiper-slide"><img src="assets/screenshot5.png" alt="Скриншот 5"/></div>
+        <div class="swiper-slide"><img src="assets/screenshot6.png" alt="Скриншот 6"/></div>
+        <div class="swiper-slide"><img src="assets/screenshot7.png" alt="Скриншот 7"/></div>
+        <div class="swiper-slide"><img src="assets/screenshot8.png" alt="Скриншот 8"/></div>
+        <div class="swiper-slide"><img src="assets/screenshot9.png" alt="Скриншот 9"/></div>
+        <div class="swiper-slide"><img src="assets/screenshot10.png" alt="Скриншот 10"/></div>
+      </div>
+      <div class="swiper-button-prev"></div>
+      <div class="swiper-button-next"></div>
+      <div class="swiper-pagination"></div>
+    </div>
+  </div>
+</section>
+
+<section id="contacts" class="contacts-block">
+  <div class="container contacts-grid">
+    <div class="contacts-left">
+      <div class="contacts-logo-row">
+        <img src="assets/irongo_logo.png" alt="Логотип 2" class="contacts-logo-icon" />
+        <h1 class="title-with-logo">
+          IronGo
+        </h1>
+      </div>
+      <p>Такси без фиксированных тарифов</p>
+      <div class="store-links compact-links">
+        <a href="https://apps.apple.com/ru/app/irongo/id1667755740?l=en-GB"><img src="assets/stores/appstore.png" alt="App Store" /></a>
+        <a href="https://play.google.com/store/apps/details?id=ru.irongodevs.iron_go&pcampaignid=web_share"><img src="assets/stores/googleplay.png" alt="Google Play" /></a>
+      </div>
+    </div>
+
+  <div class="contacts-right">
+    <h2>Контакты и политика</h2>
+    <p>Email: <a href="mailto:irongo.corporation@gmail.com">irongo.corporation@gmail.com</a></p>
+    <p>Чтобы удалить данные аккаунта, свяжитесь с нами.</p>
+    <p><a id="privacy-policy-link" href="https://irongo-seven.vercel.app/policy.html" target="_blank" rel="noopener noreferrer">Политика конфиденциальности</a></p>
+    <p><a id="privacy-policy-link" href="https://irongo-seven.vercel.app/policy.html" target="_blank" rel="noopener noreferrer">Договор оферты с водителем</a></p>
+    <p style="margin-top:20px;">Made with love ❤️</p>
+    <p style="margin-top:20px; font-size:0.9em; color:#888;">© 2025 "IronGo". Все права защищены.</p>
+  </div>
+  </div>
+</section>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/lottie-web/5.12.2/lottie.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
